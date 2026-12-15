@@ -1,12 +1,14 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>EVENTRA | Event Services</title>
 
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
@@ -22,6 +24,7 @@
     </header>
 
     <section class="hero">
+
         <h1>Welcome to EVENTRA</h1>
 
         <p>Discover. Explore. Celebrate.</p>
@@ -31,6 +34,7 @@
         <button onclick="document.getElementById('services').scrollIntoView({behavior:'smooth'})">
             Explore Services
         </button>
+
     </section>
 
     <section class="services" id="services">
@@ -42,30 +46,64 @@
             <div class="service-card">
                 <h3>Photography</h3>
                 <p>Capture your beautiful memories.</p>
+                <button class="book-btn" data-service="Photography">Book Now</button>
             </div>
 
             <div class="service-card">
                 <h3>Event Decoration</h3>
                 <p>Make every celebration special.</p>
+                <button class="book-btn" data-service="Event Decoration">Book Now</button>
             </div>
 
             <div class="service-card">
                 <h3>Birthday Parties</h3>
                 <p>Celebrate your special moments.</p>
+                <button class="book-btn" data-service="Birthday Parties">Book Now</button>
             </div>
 
             <div class="service-card">
                 <h3>Return Gifts</h3>
                 <p>Make your guests feel special.</p>
+                <button class="book-btn" data-service="Return Gifts">Book Now</button>
             </div>
 
         </div>
+
+    </section>
+
+    <section id="booking" class="booking" style="display:none;">
+
+        <h2>Book Your Service</h2>
+
+        <form id="bookingForm">
+
+            <label>Your Name</label>
+            <input type="text" id="customerName" required>
+
+            <label>Selected Service</label>
+            <input type="text" id="selectedService" readonly>
+
+            <label>Phone Number</label>
+            <input type="tel" id="phone" required>
+
+            <label>Event Date</label>
+            <input type="date" id="eventDate" required>
+
+            <label>Requirements</label>
+            <textarea id="requirements" rows="4"></textarea>
+
+            <button type="submit">Submit Booking</button>
+
+        </form>
+
     </section>
 
     <footer id="contact">
         <p>© 2026 EVENTRA. All Rights Reserved.</p>
         <p>Discover. Explore. Celebrate.</p>
     </footer>
+
+    <script src="script.js"></script>
 
 </body>
 </html>
