@@ -5,23 +5,67 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>EVENTRA | Event Services</title>
+
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <h1>Welcome to EVENTRA</h1>
+    <header>
+        <div class="logo">EVENTRA</div>
 
-    <p>Discover. Explore. Celebrate.</p>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
 
-    <p>Your one-stop platform for event services.</p>
+    <section class="hero">
+        <h1>Welcome to EVENTRA</h1>
 
-    <h2>Our Services</h2>
+        <p>Discover. Explore. Celebrate.</p>
 
-    <ul>
-        <li>Photography</li>
-        <li>Event Decoration</li>
-        <li>Birthday Parties</li>
-        <li>Return Gifts</li>
-    </ul>
+        <p>Your one-stop platform for event services.</p>
+
+        <button onclick="document.getElementById('services').scrollIntoView({behavior:'smooth'})">
+            Explore Services
+        </button>
+    </section>
+
+    <section class="services" id="services">
+
+        <h2>Our Services</h2>
+
+        <div class="service-container">
+
+            <div class="service-card">
+                <h3>Photography</h3>
+                <p>Capture your beautiful memories.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>Event Decoration</h3>
+                <p>Make every celebration special.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>Birthday Parties</h3>
+                <p>Celebrate your special moments.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>Return Gifts</h3>
+                <p>Make your guests feel special.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer id="contact">
+        <p>© 2026 EVENTRA. All Rights Reserved.</p>
+        <p>Discover. Explore. Celebrate.</p>
+    </footer>
 
 </body>
 </html>
